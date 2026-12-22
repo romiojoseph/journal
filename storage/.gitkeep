@@ -1,0 +1,2 @@
+# This file ensures the storage folder exists in git repository.
+# Database files in this directory are ignored by .gitignore.
